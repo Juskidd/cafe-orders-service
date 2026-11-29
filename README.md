@@ -2,7 +2,7 @@
 
 ```bash
 python -m pip install -r requirements.txt
-python -m uvicorn main:app
+python -m uvicorn app.main:app
 ```
 
 Swagger: http://127.0.0.1:8000/docs.
